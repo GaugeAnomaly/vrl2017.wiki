@@ -1,3 +1,3 @@
 5. etapp
-Agregeeritud päringud
+Agregeeritud päringud  
 Google autentimine (ei tööta)
