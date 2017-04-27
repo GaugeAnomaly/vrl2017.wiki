@@ -1,1 +1,3 @@
-Welcome to the vrl2017 wiki!
+5. etapp
+Agregeeritud päringud
+Google autentimine (ei tööta)
