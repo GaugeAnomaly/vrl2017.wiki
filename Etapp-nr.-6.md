@@ -1,0 +1,1 @@
+![Screenshot of GUI testing](https://ibb.co/id1Efk)
