@@ -1,1 +1,1 @@
-![Screenshot of GUI testing](https://ibb.co/id1Efk)
+![Screenshot of GUI testing](https://image.ibb.co/kTmQmQ/Screenshot_20170510_214940.png)
