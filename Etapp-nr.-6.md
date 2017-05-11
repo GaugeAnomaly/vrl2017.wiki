@@ -1,4 +1,4 @@
-Automaattestid (Seleniumiga):
+1) Automaattestid (Seleniumiga):
 
 ![Screenshot of GUI testing](https://image.ibb.co/kTmQmQ/Screenshot_20170510_214940.png)
 URL: https://ibb.co/id1Efk
@@ -11,3 +11,6 @@ URL: https://ibb.co/dFEd6Q
 
 ![Test3](https://image.ibb.co/gnngRQ/Screenshot_20170510_220756.png)  
 URL: https://ibb.co/mZ01RQ
+
+
+2) Veebilehel sisu esitamine kaardil
