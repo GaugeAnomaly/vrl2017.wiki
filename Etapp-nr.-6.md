@@ -16,4 +16,5 @@ URL: https://ibb.co/mZ01RQ
 2) Veebilehel sisu esitamine kaardil
 
 3) Jõudlustestid  
+Jõudlustestid said tehtud JMeteriga. Testiti 20 kasutajaga, kes külastasin iga 10 sekundi tagant erinevaid linke meie lehel ja kontrollis erinevaid jõudlsut kirjeldavaid parameetreid.
 https://github.com/GaugeAnomaly/vrl2017/blob/master/LoadTest.html
