@@ -37,3 +37,4 @@ c) Kasutasime https://cssminifier.com/ lehekülge kõigi .css failide minimeerim
 d) Siin oli ilmselt probleemiks see, et server seadis alles kõik püsti, kuna jääb magama peale 30 min mitteaktiivsust  
 e) staatilisi faile gzipitakse, gunicorniga gzipida ei saa. Peab mingit WSGI middleware-i kasutama või ise implemneteerima gzipimise sõltuvalt HTTP Request headeritest (kas kasutaja tahab gzipitud kujul või mitte)  
 f)  
+Peale optimeerimist on kodulehe tulemused 71/100 ja 89/100
