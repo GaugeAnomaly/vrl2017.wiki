@@ -21,12 +21,12 @@ Kas results link töötab
 Jõudlustestid said tehtud JMeteriga. Testiti 20 kasutajaga, kes külastasin iga 10 sekundi tagant erinevaid linke meie lehel ja kontrollis erinevaid jõudlsut kirjeldavaid parameetreid.
 https://github.com/GaugeAnomaly/vrl2017/blob/master/LoadTest.html
 
-4) Optimeerimine
-Enne optimeerisimst kurtis Google PageSPeed järgnevate probleemide üle:
-a) Pildifailid ei olnud kompressitud
-b) HTML ei olnud minimeeritud
-c) CSS ei olnud minimeeritud
-d) Server oli liiga aeglane
-e) Kõik failid ei olnud kompressitud
-f) JS/CSS failid takistasid lehe laadimisel renderdamist
-ning andis telefoni ja desktopi kasuamisele hinnangud vastavalt 3/10 ja 7/10.
+4) Optimeerimine  
+Enne optimeerisimst kurtis Google PageSPeed järgnevate probleemide üle:  
+a) Pildifailid ei olnud kompressitud  
+b) HTML ei olnud minimeeritud  
+c) CSS ei olnud minimeeritud  
+d) Server oli liiga aeglane  
+e) Kõik failid ei olnud kompressitud  
+f) JS/CSS failid takistasid lehe laadimisel renderdamist  
+ning andis telefoni ja desktopi kasuamisele hinnangud vastavalt 3/10 ja 7/10.  
