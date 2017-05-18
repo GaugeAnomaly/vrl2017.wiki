@@ -31,7 +31,7 @@ e) Kõik failid ei olnud kompressitud
 f) JS/CSS failid takistasid lehe laadimisel renderdamist  
 ning andis telefoni ja desktopi kasuamisele hinnangud vastavalt 3/10 ja 7/10.  
 Optimeerisime vastavalt:  
-a)  
+a) Laadisime PageSpeedi analüüsi raportist alla optimeeritud pildid  
 b) Kasutasime http://www.willpeavy.com/minifier/ lehekülge kõigi .html failide minimeerimiseks 
 c) Kasutasime https://cssminifier.com/ lehekülge kõigi .css failide minimeerimiseks  
 d)  
