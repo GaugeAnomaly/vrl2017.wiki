@@ -32,7 +32,7 @@ f) JS/CSS failid takistasid lehe laadimisel renderdamist
 ning andis telefoni ja desktopi kasuamisele hinnangud vastavalt 3/10 ja 7/10.  
 Optimeerisime vastavalt:  
 a)  
-b)  
+b) Kasutasime http://www.willpeavy.com/minifier/ lehekülge kõigi .html failide minimeerimiseks 
 c) Kasuasime https://cssminifier.com/ lehekülge kõigi .css failide minimeerimiseks  
 d)  
 e)  
