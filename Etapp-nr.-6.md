@@ -30,7 +30,7 @@ d) Server oli liiga aeglane
 e) Kõik failid ei olnud kompressitud  
 f) JS/CSS failid takistasid lehe laadimisel renderdamist  
 ning andis telefoni ja desktopi kasuamisele hinnangud vastavalt 3/10 ja 7/10.  
-Optimeerisime vastavalt:
+Optimeerisime vastavalt:  
 a)  
 b)  
 c) Kasuasime https://cssminifier.com/ lehekülge kõigi .css failide minimeerimiseks  
