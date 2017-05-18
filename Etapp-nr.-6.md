@@ -22,7 +22,7 @@ Jõudlustestid said tehtud JMeteriga. Testiti 20 kasutajaga, kes külastasin iga
 https://github.com/GaugeAnomaly/vrl2017/blob/master/LoadTest.html
 
 4) Optimeerimine  
-Enne optimeerisimst kurtis Google PageSPeed järgnevate probleemide üle:  
+Enne optimeerisimst kurtis Google PageSpeed järgnevate probleemide üle:  
 a) Pildifailid ei olnud kompressitud  
 b) HTML ei olnud minimeeritud  
 c) CSS ei olnud minimeeritud  
